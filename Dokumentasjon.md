@@ -1,13 +1,14 @@
 Blokken er laget med følgende filer:
-Models/Blocks/PowerBIBlock.cs
-Controllers/PowerBIBlockController.cs
-Views/PowerBIBlock/Index.cshtml
-EpiAlloyPowerBI/Business/PowerBI/EmbedToken
-Static/gfx/PowerBI_Logo.png
+* Models/Blocks/PowerBIBlock.cs
+* Controllers/PowerBIBlockController.cs
+* Views/PowerBIBlock/Index.cshtml
+* EpiAlloyPowerBI/Business/PowerBI/EmbedToken
+* Static/gfx/PowerBI_Logo.png
+
 Nuget-pakker som denne løsning bygger på:
-Microsoft.PowerBI.JavaScript 
-Microsoft.IdentityModel.Clients.ActiveDirectory
-RestSharp
+* Microsoft.PowerBI.JavaScript 
+* Microsoft.IdentityModel.Clients.ActiveDirectory
+* RestSharp
 (Trenger altså ikke pakken Microsoft.PowerBI.Api med avhengighet mot Newtonsoft.Json)
 
 AppSettings i web.config => 
