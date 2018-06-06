@@ -1,7 +1,3 @@
-# Dokumentasjon
-Eksempelkode med rapport implementert som en blokk i Alloy (demo site) kan lastes ned her:
-https://github.com/pontushagman/EpiAlloyPowerBI
-
 Blokken er laget med følgende filer:
 Models/Blocks/PowerBIBlock.cs
 Controllers/PowerBIBlockController.cs
